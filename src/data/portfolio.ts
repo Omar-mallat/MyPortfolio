@@ -1,7 +1,3 @@
-// ─────────────────────────────────────────────────────────────────────────────
-// Portfolio content — edit this file to update every section of the site.
-// ─────────────────────────────────────────────────────────────────────────────
-
 export type NavItem = {
   label: string;
   href: string;
@@ -49,7 +45,7 @@ export const personal = {
   name: "Omar Mallat",
   title: "Full-Stack Software Engineer",
   tagline: "I build web apps and AI-powered systems end to end.",
-  bio: "Freshly graduated software engineer specialized in web development, backend systems, and AI integration (RAG, LLMs). Strong focus on performance, problem solving, and code quality.",
+  bio: "Freshly graduated full-stack software engineer specialized in web development and backend systems. Hands-on experience with React/Next.js, Node.js, FastAPI and AI integration (RAG, LLM), with a strong focus on performance, problem solving and code quality.",
   location: "Tunis, Tunisia",
   email: "omarmallat222@gmail.com",
   phone: "+216 26 509 111",
@@ -77,7 +73,7 @@ export const projects: Project[] = [
     summary:
       "French-learning platform for children powered by an animated AI robot that speaks, listens, and guides.",
     description:
-      "ZigZag is a French-learning platform built for non-French-speaking children aged 6–9. At its core is an animated 3D robot companion that speaks, listens, and guides each child through lessons. It features real-time speech recognition and pronunciation scoring. The RAG pipeline (Whisper + Llama 3.3 + FAISS) grounds all model responses in official lesson content, eliminating hallucinations. The system is designed as scalable microservices, making it production-ready. Built as my final-year capstone project at Update It.",
+      "ZigZag is a French-learning platform for non-French-speaking children (ages 6–9), built around an animated 3D robot companion that speaks, listens and guides each child. It features real-time speech recognition with pronunciation scoring, and a RAG architecture (Whisper + Llama 3.3 + FAISS) grounding every response in the official lessons to eliminate hallucinations. It runs on a scalable microservices architecture delivering a personalized learning path and supporting load growth. The company's first venture into EdTech, built as my final-year project at Update It.",
     stack: [
       "Next.js",
       "Node.js",
@@ -88,28 +84,28 @@ export const projects: Project[] = [
       "Llama 3.3",
       "FAISS",
     ],
-    year: "2025",
+    year: "2026",
     featured: true,
   },
   {
-    title: "Budget Tracking App",
+    title: "Budget Tracking Application",
     summary:
       "Full-stack personal finance app with budgets, recurring transactions, and a rich analytics dashboard.",
     description:
-      "A full-stack personal finance app featuring JWT authentication, income/expense CRUD, and a rich dashboard showing balance history, category breakdowns, and date filters. Supports monthly budgets with real-time progress per category, recurring transactions, and type-safe database access via Prisma ORM.",
+      "A full-stack personal finance application with JWT authentication, income/expense CRUD, and a dashboard showing balance, history, and filters by category and date. Supports monthly budgets with real-time progress tracking per category and recurring transactions. The backend is built as modular authenticated REST endpoints, with type-safe database access via Prisma ORM.",
     stack: ["React", "Node.js", "Express", "PostgreSQL", "Prisma", "JWT"],
     githubUrl: "https://github.com/Omar-mallat/Budget_tracking",
-    year: "2024",
+    year: "2026",
   },
   {
     title: "Labes App",
     summary:
       "AI-powered medical transcription that cuts documentation time by ~60% with real-time voice-to-report.",
     description:
-      "A medical transcription platform enabling real-time voice transcription and automatic structured report generation. Cut documentation time for healthcare professionals by approximately 60%. Integrates OpenAI Whisper for speech recognition, FastAPI for the AI processing layer, and MongoDB for flexible report storage.",
+      "An AI-powered medical transcription platform enabling real-time voice transcription and automatic report generation, cutting documentation time by approximately 60%, with an interface optimized for consultations. Integrates OpenAI Whisper for speech recognition, FastAPI for the AI processing layer, and MongoDB for flexible report storage.",
     stack: ["React", "FastAPI", "OpenAI Whisper", "MongoDB", "Node.js"],
     githubUrl: "https://github.com/Omar-mallat/HealthCareApp",
-    year: "2024",
+    year: "2025",
   },
 ];
 
@@ -156,15 +152,23 @@ export const skills: SkillGroup[] = [
 export const experience: ExperienceItem[] = [
   {
     company: "Update It",
-    role: "Software Engineer Intern — Final Year Project",
-    period: "Oct 2024 – May 2025",
+    role: "Software Engineering Intern (Final-Year Project) — Full-Stack & AI",
+    period: "Feb. 2026 – June 2026",
     description: [
-      "Built ZigZag end-to-end: a full-stack AI French-learning platform for children.",
-      "Designed and implemented a RAG pipeline (Whisper + Llama 3.3 + FAISS) grounded in official lesson content.",
-      "Architected a scalable microservices system with Docker, real-time speech recognition, and pronunciation scoring.",
-      "Delivered the full product — from FastAPI backends to animated 3D Next.js frontend.",
+      "Designed and developed ZigZag, a French-learning platform for non-French-speaking children (ages 6–9) built around an animated 3D robot companion that speaks, listens and guides each child; the company's first venture into EdTech.",
+      "Implemented real-time speech recognition with pronunciation scoring and a RAG architecture (Whisper + Llama 3.3 + FAISS) grounding every response in the official lessons to eliminate hallucinations.",
+      "Designed a scalable microservices architecture delivering a personalized learning path and supporting load growth.",
     ],
-    tech: ["Next.js", "FastAPI", "Node.js", "Docker", "FAISS", "Llama 3.3"],
+    tech: [
+      "Next.js",
+      "Node.js",
+      "FastAPI",
+      "PostgreSQL",
+      "Docker",
+      "Whisper",
+      "Llama 3.3",
+      "FAISS",
+    ],
   },
   {
     company: "Coding Betounsi",
@@ -175,18 +179,25 @@ export const experience: ExperienceItem[] = [
       "Improved the Angular interface (in-browser payslip display) and optimized the employee creation form with a single-step contract creation.",
       "Developed backend unit tests to make payroll calculations more reliable and prevent regressions.",
     ],
-    tech: ["Python", "Angular", "FastAPI", "PostgreSQL", "Git/GitHub", "Debugging", "Unit Testing", "SwaggerUI"],
+    tech: [
+      "Python",
+      "Angular",
+      "FastAPI",
+      "PostgreSQL",
+      "Git/GitHub",
+      "Debugging",
+      "Unit Testing",
+      "SwaggerUI",
+    ],
   },
   {
     company: "BOX2HOME",
-    role: "Full-Stack Developer",
-    period: "2023",
+    role: "Software Engineering Intern",
+    period: "Jul. 2024 – Sep. 2024",
     description: [
-      "Developed web application features for an e-commerce logistics platform.",
-      "Implemented RESTful API endpoints and integrated frontend components.",
-      "Contributed to database schema design and query optimization.",
+      "Built a MERN dashboard enabling the IT manager to track and analyze developer productivity through their GitHub contributions.",
     ],
-    tech: ["React", "Node.js", "PostgreSQL", "REST APIs"],
+    tech: ["React", "MongoDB", "Node.js", "Express.js", "Postman", "RESTful API"],
   },
 ];
 
@@ -195,20 +206,18 @@ export const experience: ExperienceItem[] = [
 export const achievements: Achievement[] = [
   {
     title: "Winner — National Student Entrepreneur Competition",
-    description:
-      "First place in a national-level entrepreneurship competition for innovative tech startup concepts.",
+    description: "First place at the National Student Entrepreneur Competition, University of Gabès.",
     icon: "trophy",
   },
   {
     title: "2nd Place — ENIGDEV 3.0",
-    description:
-      "Runner-up in ENIGDEV 3.0, a national software development and innovation competition.",
+    description: "Runner-up at ENIGDEV 3.0, a problem-solving competition.",
     icon: "award",
   },
   {
     title: "TCPC by ICPC — Rank 48 / 100",
     description:
-      "Placed in the top half nationally in the Tunisian Collegiate Programming Contest organized by ICPC.",
+      "Participated in the TCPC by ICPC national competitive programming contest, ranking 48/100 (March 2026).",
     icon: "star",
   },
 ];
