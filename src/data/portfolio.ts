@@ -69,20 +69,20 @@ export const nav: NavItem[] = [
 
 export const projects: Project[] = [
   {
-    title: "ZigZag",
+    title: "Kompeti",
     summary:
-      "French-learning platform for children powered by an animated AI robot that speaks, listens, and guides.",
+      "Cross-platform app that digitizes futsal league management, from club finances to live match tracking.",
     description:
-      "ZigZag is a French-learning platform for non-French-speaking children (ages 6–9), built around an animated 3D robot companion that speaks, listens and guides each child. It features real-time speech recognition with pronunciation scoring, and a RAG architecture (Whisper + Llama 3.3 + FAISS) grounding every response in the official lessons to eliminate hallucinations. It runs on a scalable microservices architecture delivering a personalized learning path and supporting load growth. The company's first venture into EdTech, built as my final-year project at Update It.",
+      "Kompeti is a cross-platform app that digitizes futsal league management, from club finances and player rosters to live match tracking. Committees manage members, dues, and payments; coaches handle rosters and player call-ups; and on match day, goals, cards, and MVP votes are tracked live with instant push notifications — all from one app on web, Android, and iOS.",
     stack: [
-      "Next.js",
-      "Node.js",
       "FastAPI",
       "PostgreSQL",
+      "Angular",
+      "Ionic",
+      "Capacitor",
+      "Firebase",
       "Docker",
-      "Whisper",
-      "Llama 3.3",
-      "FAISS",
+      "GitHub Actions",
     ],
     year: "2026",
     featured: true,
