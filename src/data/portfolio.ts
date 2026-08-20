@@ -50,6 +50,7 @@ export const personal = {
   email: "omarmallat222@gmail.com",
   phone: "+216 26 509 111",
   cvUrl: "/cv.pdf",
+  photoUrl: "/cv-image.jpg",
   github: "https://github.com/Omar-mallat",
   linkedin: "https://www.linkedin.com/in/omar-mallat-8157951a6/",
 };

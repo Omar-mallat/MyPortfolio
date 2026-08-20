@@ -1,6 +1,7 @@
 "use client";
 
 import { motion, type Variants } from "framer-motion";
+import Image from "next/image";
 import { ArrowRight, Download, MapPin } from "lucide-react";
 import { GitHubIcon, LinkedInIcon } from "@/components/ui/BrandIcons";
 import { personal } from "@/data/portfolio";
@@ -48,6 +49,18 @@ export function Hero() {
         animate="visible"
         className="relative z-10 max-w-3xl mx-auto px-4 sm:px-6 text-center pt-20 pb-12"
       >
+        {/* Profile photo */}
+        <motion.div variants={fadeUp} className="mb-6 flex justify-center">
+          <Image
+            src={personal.photoUrl}
+            alt={personal.name}
+            width={112}
+            height={112}
+            priority
+            className="w-28 h-28 rounded-full object-cover ring-4 ring-white dark:ring-zinc-900 shadow-lg shadow-accent/10"
+          />
+        </motion.div>
+
         {/* Location badge */}
         <motion.div
           variants={fadeUp}
