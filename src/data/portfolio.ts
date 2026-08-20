@@ -85,6 +85,7 @@ export const projects: Project[] = [
       "Docker",
       "GitHub Actions",
     ],
+    liveUrl: "https://futsal-8a7e3.web.app/",
     year: "2026",
     featured: true,
   },
@@ -96,6 +97,7 @@ export const projects: Project[] = [
       "A full-stack personal finance application with JWT authentication, income/expense CRUD, and a dashboard showing balance, history, and filters by category and date. Supports monthly budgets with real-time progress tracking per category and recurring transactions. The backend is built as modular authenticated REST endpoints, with type-safe database access via Prisma ORM.",
     stack: ["React", "Node.js", "Express", "PostgreSQL", "Prisma", "JWT"],
     githubUrl: "https://github.com/Omar-mallat/Budget_tracking",
+    liveUrl: "https://orca-app-f8air.ondigitalocean.app/",
     year: "2026",
   },
   {
